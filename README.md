@@ -22,7 +22,8 @@ Hello! My name is **Song Hokroth**. I'm a student at the **Cambodia Academy of D
 
 ## Contact
 
-A professional link
+Email: hokroth.song@student.cadt.edu.kh
+(A professional link)
 
 ## 🎯 My Goal
 
