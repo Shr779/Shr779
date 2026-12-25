@@ -1,4 +1,6 @@
-# 👋 About Me
+# My Digital Literacy & AI Portfolio
+
+## 👋 About Me
 
 Hello! My name is **Song Hokroth**. I'm a student at the **Cambodia Academy of Digital Technology (CADT)**, currently studying **Data Science and Artificial Intelligence (AI)**.
 
