@@ -12,6 +12,18 @@ Hello! My name is **Song Hokroth**. I'm a student at the **Cambodia Academy of D
 - Understanding Digital Ethics and AI Governance.
 - Exploring different AI chatbots and learning how to use them for different purposes.
 
+## Tools I used
+
+- **ChatGPT:** Used for brainstorming, explanations, writing assistance, and learning.
+- **NotebookLM:** Used to summarize, analyze, and understand information from uploaded sources.
+- **Schematic Scholars:** Used to explore academic research and discover scholarly information.
+- **Perplexity AI:** Used to search for information and explore topics with cited sources.
+- **Zotero:** Used to organize, manage, and cite academic references and research materials.
+
+## Contact
+
+A professional link
+
 ## 🎯 My Goal
 
 To continue improving my knowledge and skills in Data Science and AI, explore new technologies, and apply what I learn to solve real-world problems.
@@ -20,17 +32,3 @@ To continue improving my knowledge and skills in Data Science and AI, explore ne
 
 Thank you for visiting my repository! 🚀
 
-<!--
-**Shr779/Shr779** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
